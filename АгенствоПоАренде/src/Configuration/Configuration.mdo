@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="83da9b21-df71-4f5c-8960-3371207f2f6e">
+  <name>АгенствоПоАренде</name>
+  <synonym>
+    <key>ru</key>
+    <value>Агенство по аренде</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="a1ea225e-da16-4ec6-a2fb-52a10bffe2db"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="38a04002-e2ce-48c6-b0ec-d95350b6cfdc"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="d3a47d83-4897-417d-9d8a-bce9c4458672"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="48d149fb-b1b2-468b-a662-b6e0aa1e741d"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="f5649946-aed9-4ee8-a580-498c84217809"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="c41328f7-20da-493c-a4a2-f19f06870fab"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="35a2d6cd-1392-42d6-a183-dfcecbd932ea"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="93538d55-a859-47cc-b5b5-f54d142dd82b">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+</mdclass:Configuration>
