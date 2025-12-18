@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="24ffc621-a648-4b6c-ac32-5742ba3f7eed">
+  <producedTypes>
+    <objectType typeId="76470eda-6b40-4302-8234-c45e9867fc05" valueTypeId="31afcbea-bb31-454d-bbb2-6bbb8cf4364f"/>
+    <refType typeId="45e81f9d-b54f-46af-b386-0329a0a761fc" valueTypeId="9f1ff729-a2a1-468d-a9e5-a6bbb01c1fc4"/>
+    <selectionType typeId="af60649d-d3d1-4650-9a98-401df7c6c628" valueTypeId="e3744fda-13b3-4ba5-a408-668346a4e5d3"/>
+    <listType typeId="dda5c1d2-7486-4642-89ea-e3c846a1f28e" valueTypeId="e5bdfeb3-a757-48d0-ac67-5ee6c65b5f0d"/>
+    <managerType typeId="d3a89843-dbe1-4a5b-a449-b7f6e4335269" valueTypeId="56320ba9-bcab-4dfc-8e99-336f89cdf108"/>
+  </producedTypes>
+  <name>Договоры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Договоры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Договоры.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Договоры.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="2977f6c7-6459-4450-b959-1493ccfbad4f">
+      <name>СПокупателем</name>
+      <description>С покупателем</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+      <isFolder>true</isFolder>
+    </items>
+    <items id="293b7d00-6bb4-45c3-8bb5-2a0f776516ad">
+      <name>ССобственником</name>
+      <description>С собственником</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+      <isFolder>true</isFolder>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

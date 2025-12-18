@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c3121d73-8fd0-4de3-9ab4-4ab1dba1f959">
+  <producedTypes>
+    <objectType typeId="358e86e2-a199-4a0a-a7e7-d3d2cc92a5b9" valueTypeId="07089547-4880-4e3f-87f0-871b6a03b3ea"/>
+    <managerType typeId="75e6e38f-e1c1-481d-b9d5-ebec3d82ebff" valueTypeId="27d5ad81-17f9-439e-bc70-8124fc81c236"/>
+  </producedTypes>
+  <name>АрендаЗаПериод</name>
+  <synonym>
+    <key>ru</key>
+    <value>Аренда за период</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

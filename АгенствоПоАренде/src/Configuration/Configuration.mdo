@@ -38,5 +38,11 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
-  <documents>Document.Документ</documents>
+  <catalogs>Catalog.Договоры</catalogs>
+  <catalogs>Catalog.Квартиры</catalogs>
+  <catalogs>Catalog.Клиенты</catalogs>
+  <documents>Document.ПродлениеАренды</documents>
+  <documents>Document.СдачаВАренду</documents>
+  <reports>Report.АрендаЗаПериод</reports>
+  <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
 </mdclass:Configuration>
